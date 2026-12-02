@@ -96,9 +96,7 @@ In this sample, all 5 suspect drafts started with a valid tag: no synonym or fal
 - GM: `regenerating, reason: [premature_confession]`. The rejected draft and its reason stay server-side.
 - Draft 2: `"I restored it, nothing more."` → `gm_verdict(pass)` → shown to the player.
 
-The full transcript is in `docs/transcripts/mock-playthrough.md`.
-
-The earlier mock transcript (before emotions were added) is in `docs/transcripts/mock-playthrough.md`; `npm run playthrough` now prints the emotion of every reply.
+The mock transcript is in `docs/transcripts/mock-playthrough.md` (written before emotions were added; `npm run playthrough` now prints the emotion of every reply). A real transcript with gpt-oss-120b is in `docs/transcripts/groq-playthrough.md`.
 
 ## How we built it
 
