@@ -23,3 +23,6 @@ cases/generated-*.json
 Thumbs.db
 .vscode/
 .idea/
+
+# demo video (uploaded to YouTube, not versioned)
+docs/video/
