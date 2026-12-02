@@ -1,4 +1,4 @@
-# Render Blueprint (free web service). NOT deployed by the author: review, then connect your repo on render.com.
+# Render Blueprint (free web service). The live demo runs on PythonAnywhere instead (Render asks for a card); see README.
 # One service: Flask serves the API and the built React app. Sessions live in memory, so keep ONE worker.
 services:
   - type: web

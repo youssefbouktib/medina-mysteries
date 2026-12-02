@@ -2,6 +2,8 @@
 
 **A 2D visual-novel detective game set in the Fes medina, where the characters are played by an AI.** You are the detective. Four suspects, each played by an AI with their own memory, secrets and lies, wait for your questions. Write anything you like, in **Darija, French or English**. A second AI acts as the **game master**: it checks every answer against the hidden truth, writes the clues you uncover into your notebook, and grades your final accusation.
 
+**▶ Play it online: https://youssefbouktib.pythonanywhere.com** · **🎬 Demo video (2:19, live model answers): https://youtu.be/cn9Bf2Q9eXc** · Devpost: https://devpost.com/software/medina-mysteries
+
 > Case nº 1: **The Stolen Fassi Carpet**. Before the dawn prayer, Hajj Tazi finds his storeroom empty. A century-old silk carpet, due to be sold to a Geneva collector at noon, has vanished. The padlock was not forced.
 
 ![Ba Driss cracks: his face changes because the AI tagged the reply "confessing"](docs/screenshots/11-driss-confessing.png)
@@ -137,9 +139,21 @@ LIVE_LLM=1 backend/.venv/Scripts/python -m pytest backend/tests/test_live.py -s 
 
 See [docs/TESTING.md](docs/TESTING.md) for the test plan and results.
 
-## Single-service / deployment (config only, not deployed)
+## Single-service / deployment
 
-`npm run build`, then `npm start`: Flask serves the built UI and the API on port 5050. [`render.yaml`](render.yaml) is a Render free-tier blueprint for that same single service (set `LLM_API_KEY` in the dashboard). `frontend/netlify.toml` is an optional split setup that uses `VITE_API_URL` and `CORS_ORIGINS`. Sessions live in memory, so run one worker; a restart ends running games.
+`npm run build`, then `npm start`: Flask serves the built UI and the API on port 5050.
+
+**Live deployment:** https://youssefbouktib.pythonanywhere.com runs on PythonAnywhere's free plan (no card needed; `api.groq.com` is on its outbound allowlist). Setup: `git clone` the repo, `pip3.12 install --user flask-cors python-dotenv`, upload the built `frontend/dist/`, create a *Manual configuration* web app (Python 3.12) whose WSGI file is:
+
+```python
+import sys
+sys.path.insert(0, "/home/<user>/medina-mysteries/backend")
+from run import app as application
+```
+
+and put `LLM_PROVIDER=groq` and `LLM_API_KEY=...` in `~/medina-mysteries/.env`. The free plan runs one process, which suits the in-memory sessions; log in once a month to keep the site running.
+
+Other options: the [`Dockerfile`](Dockerfile) builds the same single service as one container (any Docker host), and [`render.yaml`](render.yaml) is a Render blueprint (Render asks for a card even on its free plan; set `LLM_API_KEY` in the dashboard). `frontend/netlify.toml` is an optional split setup that uses `VITE_API_URL` and `CORS_ORIGINS`. Sessions live in memory, so run one worker; a restart ends running games.
 
 ## Stretch features
 

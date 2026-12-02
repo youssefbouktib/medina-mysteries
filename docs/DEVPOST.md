@@ -123,7 +123,7 @@ The mock transcript is in `docs/transcripts/mock-playthrough.md` (written before
 | Datasets | None |
 | Fonts | Amiri, Source Sans 3 (Google Fonts, SIL OFL) |
 | Browser APIs | Web Speech API (speech recognition + synthesis) |
-| Deployment (config only, not deployed) | `render.yaml` (Render free web service), optional `netlify.toml` |
+| Deployment | Live on PythonAnywhere's free plan: https://youssefbouktib.pythonanywhere.com (Flask serves the API and the built React app, one process). Also a `Dockerfile` and a `render.yaml` |
 
 ## AI assistance disclosure
 
@@ -175,5 +175,6 @@ LLM characters become fun when they are *constrained*. The interesting engineeri
 ## Links
 
 - Repository: https://github.com/youssefbouktib/medina-mysteries
-- Video (2–3 min): *add link*
+- Play online: https://youssefbouktib.pythonanywhere.com
+- Video (2:19, live recording): https://youtu.be/cn9Bf2Q9eXc
 - Screenshots: `docs/screenshots/`
