@@ -176,6 +176,6 @@ LLM characters become fun when they are *constrained*. The interesting engineeri
 
 ## Links
 
-- Repository: *add link*
+- Repository: https://github.com/youssefbouktib/medina-mysteries
 - Video (2–3 min): *add link*
 - Screenshots: `docs/screenshots/`
