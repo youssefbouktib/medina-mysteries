@@ -1,0 +1,11 @@
+# Optional split deployment: frontend on Netlify, API elsewhere (e.g. Render).
+# Set VITE_API_URL=https://<your-api-host> in Netlify's environment, and CORS_ORIGINS=https://<your-site> on the API.
+[build]
+  base = "frontend"
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

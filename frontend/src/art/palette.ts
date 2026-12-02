@@ -1,0 +1,25 @@
+/** One palette for every illustration, so code-drawn art and future PNGs stay consistent. */
+export const INK = "#2a1f17";
+export const PAL = {
+  ink: INK,
+  cream: "#f7efe0",
+  paper: "#fffaf1",
+  terracotta: "#b5532c",
+  terracottaDark: "#8e3d1d",
+  clay: "#d9895b",
+  sand: "#e9cfa3",
+  plaster: "#efdcbc",
+  saffron: "#e0a526",
+  gold: "#c99a3c",
+  zellige: "#1f6f6b",
+  zelligeDark: "#154d4a",
+  indigo: "#1e2a4a",
+  indigoMid: "#2b3a67",
+  indigoDye: "#3b4fa0",
+  night: "#141b30",
+  madder: "#a8432a",
+  wood: "#6b4428",
+  woodDark: "#4a2d19",
+  brass: "#c8963e",
+  green: "#3f7a4a",
+};

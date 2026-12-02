@@ -1,0 +1,245 @@
+{
+  "id": "stolen-fassi-carpet",
+  "title": "The Stolen Fassi Carpet",
+  "language_hint": "Write in Darija, French or English. Suspects answer in your language, with a Darija flavour.",
+  "setting": {
+    "city": "Fes",
+    "place": "Bazar Al Andalous, a carpet shop on Talaa Kebira, near the Attarine souk in Fes el-Bali",
+    "time": "Friday morning, the day after the theft"
+  },
+  "briefing": "Before the dawn prayer, Hajj Abdelkrim Tazi opened the back storeroom of his carpet shop and found it empty. Gone: the 'Lalla Zineb carpet', a silk-and-wool Fassi carpet woven around 1925, freshly restored, and due to be sold to a collector from Geneva at noon today. Nobody forced the front grille. The medina is waking up, the collector is on his way, and four people were close to that carpet last night. Question them, fill your notebook, then name the thief and explain why.",
+  "crime": {
+    "what": "Theft of an antique Fassi carpet (silk and wool, about 2 x 3 m) from the back storeroom of Bazar Al Andalous.",
+    "discovered": "Friday around 06:05 by Hajj Tazi, after the dawn prayer.",
+    "public_facts": [
+      "The shop closed on Thursday at 19:45.",
+      "The carpet had been rolled and stored in the back storeroom after its restoration.",
+      "The front grille was found locked and intact.",
+      "The storeroom has a back door onto a narrow derb (alley), closed with an old padlock."
+    ]
+  },
+  "suspects": [
+    {
+      "id": "tazi",
+      "name": "Hajj Abdelkrim Tazi",
+      "role": "Owner of Bazar Al Andalous",
+      "age": 64,
+      "avatar": "AT",
+      "public_bio": "Third-generation carpet merchant, respected in the Attarine souk. Hospitable, always offers mint tea. Today he looks pale.",
+      "personality": "Dignified, courteous, proud of his family's name and of the medina's crafts. Talks about tradition and trust. Gets defensive and very formal when money is mentioned.",
+      "speaking_style": "Polished French mixed with Darija courtesies (a sidi, a lalla, hamdullah, inchallah, tfeddel). Long, polite sentences. Offers tea.",
+      "knows": [
+        "He closed the shop himself on Thursday at 19:45, after rolling the restored carpet and putting it in the back storeroom.",
+        "At around 18:30 Nadia El Fassi brought the carpet back after a week of restoration. While she was there he was on the phone with the collector, M. Hartmann from Geneva, confirming the price of 180,000 dirhams. He does not know whether she heard.",
+        "Keys: he holds every key. Rachid has only a key to the front grille. During the restoration week (Monday to Thursday) he lent Nadia the key of the back padlock so she could bring her frames in through the back derb; she gave it back on Thursday at 18:30.",
+        "At 06:05 on Friday he found the back padlock hanging open: not broken, not scratched, opened with a key.",
+        "There was a fine blue powder, smudged like a footprint, on the storeroom threshold. He thought it was dirt from the alley and did not clean it.",
+        "Ba Driss is the night guard of the derb; he is old and sometimes dozes.",
+        "Rachid has seemed distracted and tired lately."
+      ],
+      "secrets": [
+        {
+          "id": "tazi_debts",
+          "truth": "The shop is in debt (about 90,000 dirhams owed to suppliers). He needed this sale badly. The insurance he raised last month covers the carpet only during transport after handover to the buyer, not theft from the shop, so the theft ruins him instead of helping him.",
+          "lie": "Business is excellent, hamdullah. Money is not a subject.",
+          "cracks_when": "The detective insists about money, insurance or debts, or mentions that the insurance was raised recently."
+        },
+        {
+          "id": "tazi_purchase",
+          "truth": "He bought the carpet in 2009 from the El Fassi family, Nadia's family, for 6,000 dirhams, in a hard year when they needed money for her grandfather's hospital bills. The weaver, Lalla Zineb El Fassi, was Nadia's grandmother; her name is woven in tiny script in the border. He is a little ashamed of the price.",
+          "lie": "He bought it 'at an auction in Meknes, years ago'.",
+          "cracks_when": "The detective mentions Nadia's family, the name woven in the border, or Lalla Zineb as a person."
+        }
+      ],
+      "alibi": "At home in the Ziat quarter with his wife from 20:15 until he left for the dawn prayer.",
+      "opening_line": "Tfeddel, a sidi l'inspecteur, sit down. I will have tea brought. Forty years in this souk and nobody ever touched my storeroom... Ask me anything."
+    },
+    {
+      "id": "rachid",
+      "name": "Rachid Bennani",
+      "role": "Apprentice salesman at the bazaar",
+      "age": 24,
+      "avatar": "RB",
+      "public_bio": "Quick-talking, charming with tourists in five languages, nervous with authority. Has a key to the front grille.",
+      "personality": "Friendly, funny, eager to please, but nervous and evasive about his evenings. Loyal to the Hajj, whom he respects like an uncle.",
+      "speaking_style": "Street Darija mixed with casual French and a little English (wallah, khoya, safi, zwin, 'normal'). Short, fast sentences, swears on his honour too often.",
+      "knows": [
+        "His key opens only the front grille. He has never had the back padlock key.",
+        "On Tuesday afternoon he saw Nadia El Fassi at the locksmith's stall of Si Lhoucine on Seffarine square. He thought she was getting a pot repaired and did not ask.",
+        "The Hajj has been stressed about money for months and owes suppliers.",
+        "The carpet was going to the Swiss collector at noon on Friday."
+      ],
+      "secrets": [
+        {
+          "id": "rachid_night",
+          "truth": "On Thursday night he secretly met his fiancee Salma at a cafe near Bab Boujloud from about 23:00 to 00:15 (her family has not yet agreed to the engagement). Walking home he passed the shop's derb at about 00:30 and greeted nobody. He was home at 00:45; his mother heard him come in. He never touched the shop.",
+          "lie": "He was at home asleep all night, 'ask my mother'.",
+          "cracks_when": "The detective says someone saw him in the derb at night, or promises discretion about his private life, or asks kindly what he is really afraid of."
+        }
+      ],
+      "alibi": "Claims he was home asleep all night.",
+      "opening_line": "Salam khoya... wallah I didn't do anything, I swear. Ask me what you want, normal."
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia El Fassi",
+      "role": "Master weaver and restorer (maalma)",
+      "age": 46,
+      "avatar": "NF",
+      "public_bio": "One of the finest restorers in Fes. Works from an atelier next to her cousin's dye workshop in Sabbaghine, the dyers' souk. Her fingertips are stained indigo blue. She restored the stolen carpet this week.",
+      "personality": "Calm, proud, precise, with a dry sense of humour. Speaks about weaving with love and authority. Becomes quiet and guarded when the carpet's history is raised.",
+      "speaking_style": "Darija with school French, measured sentences, weaving metaphors ('every knot remembers a hand'). Never raises her voice.",
+      "knows": [
+        "She restored the carpet from Monday to Thursday, using the back padlock key the Hajj lent her, and returned the key on Thursday at 18:30.",
+        "Everything in the hidden timeline: she is the thief."
+      ],
+      "secrets": [
+        {
+          "id": "nadia_family",
+          "truth": "The carpet was woven around 1925 by her grandmother, Lalla Zineb El Fassi, whose name is woven in tiny script in the border (Nadia restored that border herself). Her uncle sold it to Tazi in 2009 for 6,000 dirhams during a hard year. On Thursday at 18:30 she overheard Tazi on the phone agreeing to sell it for 180,000 dirhams to a foreign collector, so it would leave Fes forever.",
+          "lie": "It is 'just another fine old carpet; a job like any other'.",
+          "cracks_when": "The detective asks about the carpet's origin or the weaver, mentions the name in the border, Lalla Zineb, or her family."
+        },
+        {
+          "id": "nadia_key",
+          "truth": "On Tuesday she had a copy of the back padlock key made at Si Lhoucine's locksmith stall on Seffarine square.",
+          "lie": "She returned the key and has nothing to do with locks.",
+          "cracks_when": "The detective says she was seen at the locksmith in Seffarine, or asks directly about a copy of the key. Even then she claims the copy was 'for convenience' and denies the theft."
+        },
+        {
+          "id": "nadia_theft",
+          "truth": "At about 02:30 she opened the back padlock with her copy, wrapped the carpet in a clean cotton blanket and pushed it on her cousin Hamza's handcart to his dye workshop in Sabbaghine, where it is hidden, unharmed. Indigo powder from her sandals marked the threshold. She meant to keep it in the family and offer Tazi back the 6,000 dirhams.",
+          "lie": "She was asleep at home in Batha with her mother from 22:00.",
+          "cracks_when": "ONLY when the game engine says confession is allowed (the detective has the key-copy evidence plus the indigo or handcart evidence)."
+        }
+      ],
+      "alibi": "Claims she was asleep at home in the Batha quarter from 22:00; her elderly mother sleeps early and cannot confirm.",
+      "opening_line": "Salam. I restored that carpet with my own hands this week, so of course you want to see me. Go ahead."
+    },
+    {
+      "id": "driss",
+      "name": "Ba Driss Ouazzani",
+      "role": "Night guard (assas) of the derb",
+      "age": 67,
+      "avatar": "DO",
+      "public_bio": "Has watched over this derb for thirty years from his straw chair, with a thermos of mint tea and a radio. Paid by the shopkeepers. Everyone's grandfather.",
+      "personality": "Warm, talkative, full of proverbs, a little hard of hearing, fiercely protective of 'his' derb and terrified of losing his job.",
+      "speaking_style": "Almost pure Darija with a few French words, proverbs ('li bgha l3sel ysber l9ris n-nhel'), calls the detective 'a wlidi' or 'a benti'. Rambles, then gets to the point.",
+      "knows": [
+        "Around 00:30 he saw Rachid walk quickly through the derb towards his home. Rachid did not stop at the shop.",
+        "After his mint tea he dozed in his chair from about 01:00 to about 02:15.",
+        "At about 02:40 he saw a figure in a dark djellaba, hood up, pushing a covered handcart from the back of the bazaar down the derb towards Sabbaghine, the dyers' souk. The cart smelled of wet wool and dye. He thought it was a dyer starting work early, as they often do before dawn.",
+        "He did not see a face."
+      ],
+      "secrets": [
+        {
+          "id": "driss_sleep",
+          "truth": "He fell asleep between about 01:00 and 02:15 and is ashamed of it. After waking he saw the handcart at 02:40.",
+          "lie": "He did not close an eye all night and nothing happened.",
+          "cracks_when": "The detective is kind and promises not to tell the Hajj, or points out that a theft could not have happened unseen if he was awake, or asks what he saw after midnight in detail."
+        }
+      ],
+      "alibi": "On duty in the derb all night.",
+      "opening_line": "Marhba, a wlidi. Thirty years in this derb and never a theft! Sit, sit, the tea is still hot."
+    }
+  ],
+  "clues": [
+    {
+      "id": "c1",
+      "title": "The padlock was not forced",
+      "description": "The back padlock was found hanging open at 06:05: no scratches, no damage. Whoever came in used a key.",
+      "sources": ["tazi"],
+      "unlock_condition": "The suspect's reply states that the back padlock (or back door) was opened with a key / was not forced or broken.",
+      "timeline": {"time": "06:05", "note": "Tazi finds the back padlock open, not forced."}
+    },
+    {
+      "id": "c2",
+      "title": "Who held the keys",
+      "description": "Tazi holds every key. Rachid only has a key to the front grille (which was untouched). Nadia had the back padlock key from Monday to Thursday 18:30 for the restoration.",
+      "sources": ["tazi", "rachid"],
+      "unlock_condition": "The suspect's reply explains who had keys, including that Nadia had the back padlock key during the restoration week, or that Rachid only has the front grille key.",
+      "timeline": {"time": "Thu 18:30", "note": "Nadia returns the back padlock key and the restored carpet."}
+    },
+    {
+      "id": "c3",
+      "title": "Blue powder on the threshold",
+      "description": "A smudge of fine blue powder, like a footprint, on the storeroom threshold. Tazi took it for dirt. Indigo dye is used in Sabbaghine, the dyers' souk.",
+      "sources": ["tazi"],
+      "unlock_condition": "The suspect's reply mentions blue powder / a blue mark / a blue footprint on the storeroom threshold or floor."
+    },
+    {
+      "id": "c4",
+      "title": "A handcart at 02:40",
+      "description": "Ba Driss saw a hooded figure pushing a covered handcart from the back of the bazaar towards Sabbaghine (the dyers' souk) at about 02:40. It smelled of wet wool and dye. He had dozed from 01:00 to 02:15.",
+      "sources": ["driss"],
+      "unlock_condition": "The suspect's reply reveals that he saw a figure with a (covered) handcart leaving the back derb in the night, towards Sabbaghine / the dyers.",
+      "timeline": {"time": "02:40", "note": "Hooded figure with a covered handcart heads to Sabbaghine."}
+    },
+    {
+      "id": "c5",
+      "title": "Rachid in the derb at 00:30",
+      "description": "Rachid was seen walking through the derb at about 00:30, although he claimed he was asleep at home. He admits he was secretly meeting his fiancee near Bab Boujloud and was home by 00:45. He did not stop at the shop.",
+      "sources": ["driss", "rachid"],
+      "unlock_condition": "The reply reveals that Rachid was out of his home that night: Ba Driss saw him in the derb around 00:30, or Rachid admits his night out (meeting Salma, a café near Bab Boujloud, or passing through the derb).",
+      "timeline": {"time": "00:30", "note": "Rachid walks through the derb on his way home."}
+    },
+    {
+      "id": "c6",
+      "title": "Debts and a useless insurance",
+      "description": "The shop owes about 90,000 dirhams. Tazi raised the insurance last month, but it only covers the carpet during transport after handover: the theft ruins him instead of paying him.",
+      "sources": ["tazi", "rachid"],
+      "unlock_condition": "The reply reveals that Tazi has money problems / debts, or explains what the insurance does and does not cover."
+    },
+    {
+      "id": "c7",
+      "title": "Lalla Zineb's carpet",
+      "description": "The carpet was woven around 1925 by Lalla Zineb El Fassi, Nadia's grandmother; her name is woven in the border. Nadia's family sold it to Tazi in 2009 for 6,000 dirhams. On Thursday Tazi agreed to sell it for 180,000 dirhams to a collector abroad.",
+      "sources": ["nadia", "tazi"],
+      "unlock_condition": "The reply reveals that the carpet was woven by Nadia's grandmother / belonged to Nadia's family (and was sold to Tazi)."
+    },
+    {
+      "id": "c8",
+      "title": "A copy of the key",
+      "description": "On Tuesday Nadia had a copy of the back padlock key cut at Si Lhoucine's locksmith stall on Seffarine square.",
+      "sources": ["rachid", "nadia"],
+      "unlock_condition": "The reply reveals that Nadia was seen at the locksmith in Seffarine, i.e. at Si Lhoucine's stall or place on Seffarine square (Rachid), or that she had a copy of the key made (Nadia).",
+      "timeline": {"time": "Tue", "note": "Nadia at the Seffarine locksmith."}
+    }
+  ],
+  "solution": {
+    "culprit_id": "nadia",
+    "motive": "To take back her grandmother Lalla Zineb's carpet, sold cheaply by her family in a hard year, before Tazi sold it abroad for thirty times the price.",
+    "method": "She had a copy of the back padlock key made on Tuesday, opened the storeroom at about 02:30 and took the carpet on her cousin's handcart to the dyers' souk.",
+    "key_clues": ["c1", "c2", "c3", "c4", "c7", "c8"],
+    "red_herrings": ["c5", "c6"],
+    "confession_requires": {"all_of": ["c8"], "any_of": ["c3", "c4"]},
+    "secret_terms": ["Hamza", "hidden in the dye workshop", "02:30"],
+    "rubric": {
+      "motive_points": [
+        {"id": "m_family", "text": "The carpet belonged to Nadia's family / was woven by her grandmother.", "keywords": ["grandmother", "grand-mère", "grand-mere", "jedda", "family", "famille", "zineb", "heritage", "héritage"]},
+        {"id": "m_sale", "text": "It was about to be sold abroad for far more than her family received.", "keywords": ["180", "sold", "vendu", "collector", "collectionneur", "geneva", "genève", "6,000", "6000", "abroad", "price", "prix"]}
+      ],
+      "evidence_points": [
+        {"id": "e_key", "text": "The padlock was opened with a key, and Nadia had a copy made (locksmith in Seffarine).", "keywords": ["copy", "copie", "locksmith", "serrurier", "seffarine", "duplicate", "double"]},
+        {"id": "e_indigo", "text": "Indigo/blue powder on the threshold links to Nadia, whose hands are stained indigo.", "keywords": ["indigo", "blue", "bleu", "powder", "poudre", "dye", "teinture"]},
+        {"id": "e_cart", "text": "The handcart at 02:40 headed to Sabbaghine, the dyers' souk where Nadia works.", "keywords": ["handcart", "cart", "charrette", "karossa", "sabbaghine", "dyers", "teinturiers", "02:40", "2:40"]},
+        {"id": "e_herring", "text": "Rachid's night out and Tazi's debts do not explain the theft (red herrings).", "keywords": ["rachid", "fiancee", "fiancée", "insurance", "assurance", "debt", "dette"]}
+      ]
+    },
+    "full_story": "On Thursday at 18:30, Nadia El Fassi brought back the carpet she had spent the week restoring, the carpet her own grandmother, Lalla Zineb, had woven around 1925. While returning the back padlock key, she overheard Hajj Tazi on the phone agreeing to sell it for 180,000 dirhams to a collector in Geneva. Her family had sold it to him for 6,000 dirhams in 2009 to pay her grandfather's hospital bills. She had already had a copy of the back key cut on Tuesday at Si Lhoucine's stall in Seffarine, half-telling herself it was for convenience. That night, at about 02:30, she opened the padlock with her copy, wrapped the carpet in a clean cotton blanket and pushed it on her cousin Hamza's handcart down the derb to his dye workshop in Sabbaghine. The indigo powder from her sandals left a blue smudge on the threshold, and Ba Driss, just awake after dozing off, saw a hooded figure with a cart at 02:40 and took her for an early dyer. Rachid's walk through the derb at 00:30 was only a young man coming home from a secret meeting with his fiancee; Tazi's debts and new insurance made him look suspicious, but the theft ruined him. The carpet is safe. Nadia planned to offer Tazi back the 6,000 dirhams. What happens next is a matter for the Hajj, the family, and perhaps a qadi; but the name in the border has been heard again."
+  },
+  "hidden_timeline": [
+    {"time": "2009", "event": "Nadia's uncle sells Lalla Zineb's carpet to Tazi for 6,000 dirhams."},
+    {"time": "Mon", "event": "Nadia starts restoring the carpet; Tazi lends her the back padlock key."},
+    {"time": "Tue 15:00", "event": "Nadia has a copy of the back key cut at Si Lhoucine's stall, Seffarine. Rachid sees her there."},
+    {"time": "Thu 18:30", "event": "Nadia returns the carpet and the key; she overhears Tazi agree 180,000 dirhams with M. Hartmann."},
+    {"time": "Thu 19:45", "event": "Tazi stores the carpet in the back storeroom and closes the shop."},
+    {"time": "Thu 23:00", "event": "Rachid meets his fiancee Salma near Bab Boujloud."},
+    {"time": "Fri 00:30", "event": "Rachid walks through the derb on his way home (seen by Ba Driss)."},
+    {"time": "Fri 01:00", "event": "Ba Driss dozes off in his chair."},
+    {"time": "Fri 02:15", "event": "Ba Driss wakes up."},
+    {"time": "Fri 02:30", "event": "Nadia opens the back padlock with her copy and takes the carpet."},
+    {"time": "Fri 02:40", "event": "Ba Driss sees a hooded figure pushing a covered handcart towards Sabbaghine."},
+    {"time": "Fri 06:05", "event": "Tazi finds the padlock open and the storeroom empty; blue powder on the threshold."}
+  ]
+}

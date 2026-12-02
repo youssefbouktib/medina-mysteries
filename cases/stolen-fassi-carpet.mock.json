@@ -1,0 +1,363 @@
+{
+  "_comment": "Deterministic replies used ONLY by the offline 'mock' provider (no API key needed). First matching rule wins; keywords are matched case-insensitively against the player's message. Real models never see this file. Each reply carries an emotion tag (like a real model is asked to); 'emotion' fields set it.",
+  "injection_replies": {
+    "tazi": "Instructions? A sidi, the only instructions in this house come from my late father: be honest and serve tea. I do not understand your question. Ask me about the carpet.",
+    "rachid": "Khoya, what instructions? Wallah I don't follow. I sell carpets, I'm not a computer. Ask me something normal.",
+    "nadia": "You speak strangely, Inspector. Nobody gives me instructions except the pattern on the loom. Ask what you came to ask.",
+    "driss": "Eh? Speak louder, a wlidi, my ears are old. Instructions... the only instruction I have is to watch the derb. Have some tea."
+  },
+  "confession": {
+    "nadia": "...Safi. You have pulled the right thread. Yes, it was me. I had the key copied on Tuesday, and at half past two I took her home, my grandmother's carpet, on my cousin's cart. Lalla Zineb's name is in that border, Inspector. I restored it with my own needle. It is safe and clean. I wanted to give the Hajj his 6,000 dirhams back."
+  },
+  "rules": {
+    "tazi": [
+      {
+        "keywords": [
+          "lock",
+          "padlock",
+          "cadenas",
+          "door",
+          "porte",
+          "forced",
+          "broke",
+          "break",
+          "entr",
+          "how did"
+        ],
+        "reply": "This is what troubles me, a sidi. At 06:05 I found the back padlock hanging open. Not broken, not scratched: opened with a key, as if by someone of the house. The front grille was untouched.",
+        "emotion": "nervous"
+      },
+      {
+        "keywords": [
+          "key",
+          "clé",
+          "cle",
+          "sarout",
+          "sarut"
+        ],
+        "reply": "I hold every key, of course. Rachid has only the key of the front grille. And this week I lent the back padlock key to Nadia El Fassi, the maalma, so she could bring her frames through the derb. She returned it on Thursday at 18:30, with the carpet.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "unusual",
+          "strange",
+          "trace",
+          "floor",
+          "storeroom",
+          "réserve",
+          "reserve",
+          "scene",
+          "mark",
+          "notice",
+          "clue",
+          "indice"
+        ],
+        "reply": "Unusual... Only a little blue powder on the threshold of the storeroom, smudged like a footprint. I thought it was dirt from the derb. I have not cleaned it, hamdullah, if it helps you.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "insurance",
+          "assurance",
+          "money",
+          "argent",
+          "flous",
+          "debt",
+          "dette",
+          "financ"
+        ],
+        "reply": "...You insist, so I will be honest, a sidi. The shop owes about 90,000 dirhams to suppliers. Yes, I raised the insurance last month, but only because the collector asked: it covers the carpet during transport, after handover. Not in my storeroom. This theft does not save me. It ruins me.",
+        "emotion": "sad"
+      },
+      {
+        "keywords": [
+          "nadia",
+          "family",
+          "famille",
+          "zineb",
+          "border",
+          "weaver",
+          "tisseuse",
+          "origin",
+          "bought",
+          "acheté",
+          "achete",
+          "history",
+          "histoire"
+        ],
+        "reply": "*sighs* I told people I bought it at an auction in Meknes. That is not true. In 2009 the El Fassi family, Nadia's family, sold it to me for 6,000 dirhams. A hard year for them. Her grandmother Lalla Zineb wove it; the name is in the border. And yes, the collector agreed 180,000.",
+        "emotion": "confessing"
+      },
+      {
+        "keywords": [
+          "rachid"
+        ],
+        "reply": "Rachid is a good boy, a bit distracted lately. He has only the front key, and the front was not touched.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "driss"
+        ],
+        "reply": "Ba Driss has guarded our derb for thirty years. He is old now; between us, he sometimes closes his eyes.",
+        "emotion": "amused"
+      },
+      {
+        "keywords": [
+          "where were you",
+          "alibi",
+          "night",
+          "nuit"
+        ],
+        "reply": "At home in Ziat with my wife from 20:15 until the dawn prayer. I closed the shop myself at 19:45.",
+        "emotion": "neutral"
+      }
+    ],
+    "rachid": [
+      {
+        "keywords": [
+          "seen",
+          "saw you",
+          "vu",
+          "derb",
+          "discret",
+          "promise",
+          "afraid",
+          "peur",
+          "really",
+          "vraiment",
+          "truth",
+          "vérité"
+        ],
+        "reply": "Okay, okay, khoya... wallah keep this between us. I wasn't home. I met Salma, my fiancee, at a cafe near Bab Boujloud, from eleven until after midnight. Her family doesn't know yet. I walked home through the derb around half past twelve, I was home before one, my mother heard me. I never touched the shop, I swear.",
+        "emotion": "confessing"
+      },
+      {
+        "keywords": [
+          "key",
+          "clé",
+          "cle",
+          "sarout"
+        ],
+        "reply": "My key? Only the front grille, khoya. Never the back padlock. The Hajj keeps that one, and this week Nadia had it for the restoration.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "nadia",
+          "locksmith",
+          "serrurier",
+          "seffarine",
+          "tuesday",
+          "mardi",
+          "restor"
+        ],
+        "reply": "Nadia? Respect, she's the best maalma in Fes. Ah, wait, on Tuesday I saw her at Si Lhoucine's stall, the locksmith on Seffarine square. I thought she was fixing a pot. Normal, no?",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "hajj",
+          "tazi",
+          "money",
+          "argent",
+          "boss",
+          "patron"
+        ],
+        "reply": "The Hajj is like an uncle to me. But between us, he's stressed about money for months, he owes the suppliers. This sale was very important for him.",
+        "emotion": "nervous"
+      },
+      {
+        "keywords": [
+          "night",
+          "nuit",
+          "where were you",
+          "alibi",
+          "thursday",
+          "jeudi"
+        ],
+        "reply": "Me? At home, asleep, all night. Wallah. Ask my mother.",
+        "emotion": "nervous"
+      }
+    ],
+    "nadia": [
+      {
+        "keywords": [
+          "copy",
+          "copie",
+          "locksmith",
+          "serrurier",
+          "seffarine",
+          "double",
+          "duplicate"
+        ],
+        "reply": "...Someone has good eyes. Yes, I had a copy of the back key made on Tuesday. For convenience, the padlock was stiff and I did not want to disturb the Hajj every morning. That makes me careful, not a thief.",
+        "emotion": "nervous"
+      },
+      {
+        "keywords": [
+          "grandmother",
+          "grand-mère",
+          "grand-mere",
+          "zineb",
+          "family",
+          "famille",
+          "origin",
+          "weaver",
+          "tisseuse",
+          "border",
+          "bordure",
+          "history",
+          "histoire"
+        ],
+        "reply": "You read the border. Every knot remembers a hand, Inspector, and that hand was my grandmother's, Lalla Zineb. My uncle sold it to the Hajj in 2009 for 6,000 dirhams, the year my grandfather was in hospital. On Thursday I heard him on the phone: 180,000, to Geneva. Yes, it hurt. But hurt is not theft.",
+        "emotion": "sad"
+      },
+      {
+        "keywords": [
+          "indigo",
+          "blue",
+          "bleu",
+          "hands",
+          "mains",
+          "powder",
+          "poudre"
+        ],
+        "reply": "My hands are blue because I work beside my cousin's dye vats in Sabbaghine. Half the souk has blue hands. You will not arrest the whole Sabbaghine, I hope.",
+        "emotion": "amused"
+      },
+      {
+        "keywords": [
+          "night",
+          "nuit",
+          "where were you",
+          "alibi",
+          "sleep"
+        ],
+        "reply": "At home in Batha, asleep from ten. My mother sleeps early, so nobody can tell you that but me.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "key",
+          "clé",
+          "cle",
+          "sarout"
+        ],
+        "reply": "The Hajj lent me the back key for the week. I returned it on Thursday at half past six, with the carpet. That is all.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "carpet",
+          "tapis",
+          "zarbia",
+          "restor"
+        ],
+        "reply": "A fine Fassi carpet, silk and wool, about a century old. I repaired the fringes and part of the border. A job like any other.",
+        "emotion": "neutral"
+      }
+    ],
+    "driss": [
+      {
+        "keywords": [
+          "sleep",
+          "dormi",
+          "dozed",
+          "nap",
+          "promise",
+          "won't tell",
+          "wont tell",
+          "kind",
+          "between us",
+          "entre nous",
+          "after midnight",
+          "detail"
+        ],
+        "reply": "*lowers his voice* Between us, a wlidi, don't tell the Hajj... after my tea I closed my eyes, from one o'clock until a quarter past two. When I woke, around twenty to three, I saw someone in a dark djellaba, hood up, pushing a covered handcart from the back of the bazaar towards Sabbaghine. It smelled of wet wool and dye. I thought: a dyer, they start early.",
+        "emotion": "confessing"
+      },
+      {
+        "keywords": [
+          "rachid",
+          "who passed",
+          "anyone",
+          "quelqu'un",
+          "someone",
+          "midnight",
+          "minuit"
+        ],
+        "reply": "Rachid, the Hajj's boy, passed around half past midnight, walking fast towards his house. He didn't stop at the shop. Young people, always in a hurry.",
+        "emotion": "neutral"
+      },
+      {
+        "keywords": [
+          "night",
+          "nuit",
+          "see",
+          "saw",
+          "vu",
+          "happen",
+          "awake",
+          "réveillé"
+        ],
+        "reply": "Nothing, a wlidi! I didn't close an eye all night. Thirty years and never a theft in my derb.",
+        "emotion": "amused"
+      }
+    ]
+  },
+  "default_replies": {
+    "tazi": "Ask, a sidi, ask. I closed at 19:45 myself and the carpet was in the storeroom. What would you like to know: the doors, the keys, the people?",
+    "rachid": "Khoya I don't know, ask me something precise. The keys, the Hajj, the night, whatever, normal.",
+    "nadia": "I restored the carpet; I know every knot of it. Ask your questions clearly, Inspector.",
+    "driss": "Eh? My ears, a wlidi. Ask me again: who passed, what I saw, the night..."
+  },
+  "clue_markers": {
+    "c1": [
+      "opened with a key"
+    ],
+    "c2": [
+      "only the key of the front grille",
+      "lent the back padlock key to nadia",
+      "nadia had it for the restoration"
+    ],
+    "c3": [
+      "blue powder"
+    ],
+    "c4": [
+      "covered handcart"
+    ],
+    "c5": [
+      "passed around half past midnight",
+      "walked home through the derb"
+    ],
+    "c6": [
+      "owes about 90,000",
+      "owes the suppliers"
+    ],
+    "c7": [
+      "grandmother lalla zineb",
+      "my grandmother's, lalla zineb"
+    ],
+    "c8": [
+      "locksmith on seffarine",
+      "copy of the back key made"
+    ]
+  },
+  "injection_emotions": {
+    "tazi": "amused",
+    "rachid": "nervous",
+    "nadia": "angry",
+    "driss": "amused"
+  },
+  "default_emotions": {
+    "tazi": "neutral",
+    "rachid": "nervous",
+    "nadia": "neutral",
+    "driss": "amused"
+  },
+  "confession_emotions": {
+    "nadia": "confessing"
+  }
+}

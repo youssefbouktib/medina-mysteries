@@ -1,0 +1,13 @@
+{
+  "name": "medina-mysteries",
+  "private": true,
+  "description": "AI detective game in the Fes medina. Root scripts orchestrate the Flask backend and the Vite frontend.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node scripts/py.mjs -m pytest backend -q && npm test --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "node scripts/py.mjs backend/run.py",
+    "playthrough": "node scripts/py.mjs scripts/playthrough.py"
+  }
+}
